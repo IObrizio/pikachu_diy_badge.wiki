@@ -5,7 +5,7 @@ PCB design contest 2020 EasyEDA , JLCpcb.com lcsc.com
 
 # BOM 
 
-![Bill of materials](https://github.com/IObrizio/pikachu_diy_badge/blob/main/BOM_pikachu_2020-12-04_14-25-58.csv)
+[Bill of materials](https://github.com/IObrizio/pikachu_diy_badge/blob/main/BOM_pikachu_2020-12-04_14-25-58.csv)
 
 
 - Schematic
